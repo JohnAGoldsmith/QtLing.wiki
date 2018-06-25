@@ -1,0 +1,1 @@
+For some reason, the 13-agon was not implemented. I implemented it today (Sun June 24 2018), and fixed some small placement issues for affixes.

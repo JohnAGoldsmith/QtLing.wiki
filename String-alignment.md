@@ -1,0 +1,1 @@
+I created a new class, String Alignment, which will be used primarily to take pairs of signatures, and align the corresponding affixes between the two signatures. Like, with NULL.ed.ing.s we align with NULL.ped.ping.s... June 24, 2018. JG.
